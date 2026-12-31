@@ -50,7 +50,7 @@ public class HelloApp extends Application {
         VBox root = new VBox(label);
 
         stage.setScene(new Scene(root, 300, 200));
-        stage.setTitle("My App");
+        stage.setTitle("My Authentication");
         stage.show();
     }
 
