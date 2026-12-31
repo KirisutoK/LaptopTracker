@@ -67,7 +67,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
                 <configuration>
-                    <mainClass>io.github.kirisutok.laptoptracker.HelloApplication</mainClass>
+                    <mainClass>io.github.kirisutok.laptoptracker.App</mainClass>
                 </configuration>
             </plugin>
         </plugins>

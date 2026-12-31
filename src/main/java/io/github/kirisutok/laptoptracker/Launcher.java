@@ -4,7 +4,7 @@ import javafx.application.Application;
 
 public class Launcher {
     public static void main(String[] args) {
-        Application.launch(HelloApplication.class, args);
+        Application.launch(App.class, args);
     }
 
     // NOTE: You will see an "Unsupported JavaFX configuration" warning when you run this. It's safe to ignore.
