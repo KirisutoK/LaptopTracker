@@ -12,31 +12,6 @@ public class Authentication extends Application {
         FXMLLoader AuthenticationUI = new FXMLLoader(Authentication.class.getResource("Authentication.fxml")); // grabs the FXML (SceneBuilder)
         Scene logInScreen = new Scene(AuthenticationUI.load()); // Loads the FXML (SceneBuilder) into the Scene
 
-        // CONNECT VISUALS
-//        Button logInButton = (Button) AuthenticationUI.getNamespace().get("logInButton");
-//        Button signInButton = (Button) AuthenticationUI.getNamespace().get("signInButton");
-
-        // EVENTS
-//        signInButton.setOnAction(event -> {
-//            try {
-//                // POP-UPS IN PROGRESS UI
-//                FXMLLoader inProgressPopUpUI = new FXMLLoader(Authentication.class.getResource("inProgressPopUp.fxml"));
-//                Stage popUpStage = new Stage();
-//                Scene popUpScene = new Scene(inProgressPopUpUI.load());
-//
-//                // SET UP
-//                popUpStage.setTitle("Pop-Up Message");
-//                popUpStage.setScene(popUpScene);
-//                popUpStage.initOwner(stage);                          // belongs to the login window
-//                popUpStage.initModality(Modality.APPLICATION_MODAL);  // blocks the login window until closed
-//                popUpStage.show();
-//            } catch (Exception e) {
-//                e.printStackTrace();
-//            }
-//        });
-
-
-
         // SETTING IT UP
         stage.setResizable(false);
         stage.setScene(logInScreen);

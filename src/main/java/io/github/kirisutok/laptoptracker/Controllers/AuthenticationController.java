@@ -16,7 +16,7 @@ public class AuthenticationController {
     @FXML private Button logInButton; // private/public doesnt really matter but it's profesional standard to use it
     @FXML private Button signInButton;
 
-    //=======CONSTRUCTOR=======// NOTE: IN ORDER TO USE THIS FILES WE NEED A CONSTRUCTOR TO CREATE INSTANCES FROM OTHER FILES
+    //=======EVENTS=======//
     @FXML private void signInButton_onClick() {
         try {
             // POP-UPS IN PROGRESS UI
@@ -34,11 +34,22 @@ public class AuthenticationController {
         }
     }
 
-    //==========GETTERS==========\\ NOTE: TO ACCESS THE PRIVATE VARIABLES AND USE IT TO OTHER FILES
+    @FXML private void logInButton_onClick() {
+        try {
+            // POP-UPS IN PROGRESS UI
+            FXMLLoader mainScreenUI = new FXMLLoader(Authentication.class.getResource("MainScreen.fxml"));
+            Stage mainScreenStage = new Stage();
+            Scene mainScreenScene = new Scene(mainScreenUI.load());
 
-    //==========SETTERS==========\\ NOTE: CHANGES THE VARIABLES ON THIS FILE
-
-    //===========METHODS===========\\ NOTE: THIS ARE THE SPECIFIC PROCESS IN ORDER TO MEET THE DESIRED RESULTS
+            // SET UP
+            mainScreenStage.setTitle("Laptop Tracker");
+            mainScreenStage.setScene(mainScreenScene);
+            mainScreenStage.initModality(Modality.APPLICATION_MODAL);  // blocks the login window until closed
+            mainScreenStage.show();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
 
 
     // ================================================== OTHER CLASSES ================================================== \\
