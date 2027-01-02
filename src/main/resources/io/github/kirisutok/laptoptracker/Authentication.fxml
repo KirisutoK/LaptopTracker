@@ -12,7 +12,7 @@
 
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="546.0" prefWidth="694.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="io.github.kirisutok.laptoptracker.Controllers.AuthenticationController">
    <children>
-      <Button fx:id="logInButton" layoutX="209.0" layoutY="318.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="276.0" text="Log-In" />
+      <Button fx:id="logInButton" layoutX="209.0" layoutY="318.0" mnemonicParsing="false" onAction="#logInButton_onClick" prefHeight="26.0" prefWidth="276.0" text="Log-In" />
       <Button fx:id="signInButton" layoutX="603.0" layoutY="506.0" mnemonicParsing="false" onAction="#signInButton_onClick" prefHeight="26.0" prefWidth="77.0" text="Set-Up" textOverrun="CLIP" />
       <TextField fx:id="usernameInput" alignment="CENTER" layoutX="144.0" layoutY="246.0" prefHeight="26.0" prefWidth="406.0" promptText="Enter Username">
          <font>
